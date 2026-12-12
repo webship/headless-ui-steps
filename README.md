@@ -252,6 +252,10 @@ goes, how long a list's options stay after a choice, what a dialog does to the r
 steps were written from that, and are proven on Headless UI 2.2.10 for React and 1.7.23 for Vue, in English, with
 Chromium.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
