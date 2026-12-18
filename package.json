@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/headless-ui-steps",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Cucumber step definitions for sites and apps built with Headless UI (Tailwind Labs' unstyled, accessible components for React and Vue): menus, select and search lists, dialogs, popovers, panels, tabs, switches, radio groups and fields, each waiting on the component's own state and the end of its transitions, never a fixed time. For webship-js.",
   "main": "tests/step-definitions/headless-ui-helpers.js",
   "files": [
